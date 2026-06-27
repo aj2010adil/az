@@ -1,5 +1,9 @@
 from datetime import datetime
 from pathlib import Path
+import sys
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT_DIR))
 
 from dp700_sample.pipeline import INPUT_FILE, OUTPUT_FILE, aggregate_data, load_data, save_data, transform_data
 from dp700_sample.state_store import load_state, save_state

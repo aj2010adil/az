@@ -1,4 +1,5 @@
 .venv/
 dp700_sample/output/
+dp700_sample/state.json
 __pycache__/
 *.pyc

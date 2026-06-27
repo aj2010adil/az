@@ -18,6 +18,17 @@ pip install -r requirements.txt
 python dp700_sample/pipeline.py
 ```
 
+## Run with saved state
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m dp700_sample.run_with_state
+```
+
+This will load any saved state from `dp700_sample/state.json`, run the pipeline, and persist the latest run metadata.
+
 ## DP-700 relevance
 
 This small sample demonstrates:
