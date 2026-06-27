@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,region,product_id,product_name,quantity,unit_price
+1001,2026-06-01,C001,North,P001,Widget A,10,12.5
+1002,2026-06-01,C002,South,P002,Widget B,5,20.0
+1003,2026-06-02,C003,East,P001,Widget A,3,12.5
+1004,2026-06-02,C004,West,P003,Widget C,7,15.0
+1005,2026-06-03,C001,North,P002,Widget B,2,20.0
